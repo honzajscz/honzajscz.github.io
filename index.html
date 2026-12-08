@@ -183,7 +183,7 @@ dialog.lb button{font:inherit;background:none;border:1px solid var(--rule);color
   *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
   body{font-size:9.6pt;line-height:1.42;background:#fff}
   html[lang="de"] body{font-size:9.1pt;line-height:1.38}
-  html[lang="de"] .lede{font-size:11pt}
+  html[lang="de"] .lede{font-size:10.3pt}
   .sheet{max-width:none;padding:0}
   .langs,.snaps,.noprint,.contact .big,.contact>.m,dialog{display:none!important}
   .printonly{display:block}
@@ -191,11 +191,11 @@ dialog.lb button{font:inherit;background:none;border:1px solid var(--rule);color
   .strip{grid-template-columns:1fr auto auto auto!important}
   .strip>div{padding:6px 10px}
   .mast{padding-top:16px}
-  .mast h1,html[lang="de"] .mast h1{font-size:58pt}
+  .mast h1,html[lang="de"] .mast h1{font-size:50pt}
   .photo{width:30mm}
   .mast-row{margin-top:12px}
   .mast-row>div{padding:12px 16px 12px 0}
-  .lede{font-size:12pt}
+  .lede{font-size:10.8pt}
   .spec td{padding:3px 0}
   .nums>div{padding:10px 12px}
   .nums b{font-size:28pt}
@@ -222,6 +222,12 @@ dialog.lb button{font:inherit;background:none;border:1px solid var(--rule);color
   .contact p{margin-top:0}
   footer{padding:8px 0 0}
   #experience{break-before:page}
+  .spec td{font-size:7.6pt;padding:2px 0;line-height:1.3}
+  .mast{padding-top:10px}
+  .nums b{font-size:24pt}
+  .nums>div{padding:7px 10px}
+  .cap p{font-size:8.2pt;line-height:1.35}
+  .cap{padding:6px 9px}
   .caps{grid-template-columns:repeat(3,1fr)!important}
   .cap.ai{grid-column:1/-1}
   .mast-row{grid-template-columns:1.3fr 1fr!important}
@@ -254,16 +260,16 @@ dialog.lb button{font:inherit;background:none;border:1px solid var(--rule);color
     </div>
     <div class="mast-row">
       <div>
-        <p class="lede en">Independent freelance .NET developer since 2010, with 15+ years across the whole stack: web, desktop, mobile, back-end services, databases, Azure, DevOps and AI integration. I take software from first prototype to production, migrate legacy systems to modern .NET and automate how teams build and ship.</p>
-        <p class="lede de">Selbstständiger Freelance-.NET-Entwickler seit 2010, mit über 15 Jahren Erfahrung im gesamten Stack: Web, Desktop, Mobile, Backend-Services, Datenbanken, Azure, DevOps und KI-Integration. Ich bringe Software vom ersten Prototyp bis in die Produktion, migriere Altsysteme auf modernes .NET und automatisiere, wie Teams Software bauen und ausliefern.</p>
+        <p class="lede en">Full-stack .NET developer and forward deployed engineer, freelancing since 2010 with 15+ years across the whole stack: web, desktop, mobile, back-end services, databases, Azure and DevOps. I work independently and directly with the client, from requirements to production, using an AI-first workflow (Claude Code, MCP servers, LLM integration) that lets me deliver far more on my own. I also migrate legacy systems to modern .NET and automate how teams build and ship.</p>
+        <p class="lede de">Full-Stack-.NET-Entwickler und Forward Deployed Engineer, seit 2010 selbstständig, mit über 15 Jahren Erfahrung im gesamten Stack: Web, Desktop, Mobile, Backend-Services, Datenbanken, Azure und DevOps. Ich arbeite eigenständig und direkt beim Kunden, von den Anforderungen bis in die Produktion, mit einer AI-first-Arbeitsweise (Claude Code, MCP-Server, LLM-Integration), mit der ich allein deutlich mehr liefere. Ausserdem migriere ich Altsysteme auf modernes .NET und automatisiere, wie Teams Software bauen und ausliefern.</p>
       </div>
       <div>
         <table class="spec m">
           <tr><td><span class="en">Primary stack</span><span class="de">Haupt-Stack</span></td><td>C#, .NET 10, ASP.NET Core</td></tr>
           <tr><td><span class="en">Platforms</span><span class="de">Plattformen</span></td><td><span class="en">Web, desktop, mobile, server</span><span class="de">Web, Desktop, Mobile, Server</span></td></tr>
           <tr><td>Cloud</td><td>Microsoft Azure</td></tr>
-          <tr><td>AI</td><td>MCP, LLM integration, agents</td></tr>
-          <tr><td><span class="en">Engagement</span><span class="de">Zusammenarbeit</span></td><td><span class="en">Freelance since 2010, remote</span><span class="de">Freelance seit 2010, remote</span></td></tr>
+          <tr><td><span class="en">AI</span><span class="de">KI</span></td><td><span class="en">AI-first: Claude Code, MCP servers, LLM integration</span><span class="de">AI-first: Claude Code, MCP-Server, LLM-Integration</span></td></tr>
+          <tr><td><span class="en">Engagement</span><span class="de">Zusammenarbeit</span></td><td><span class="en">Freelance since 2010, remote, forward deployed</span><span class="de">Freelance seit 2010, remote, Forward Deployed</span></td></tr>
           <tr><td><span class="en">Languages</span><span class="de">Sprachen</span></td><td><span class="en">English, German, Czech</span><span class="de">Deutsch, Englisch, Tschechisch</span></td></tr>
           <tr><td><span class="en">Contact</span><span class="de">Kontakt</span></td><td><a href="mailto:jan.vratislav@gmail.com">jan.vratislav@gmail.com</a></td></tr>
           <tr class="noprint"><td>CV</td><td><a class="en" href="cv-jan-vratislav-en.pdf" download>CV (PDF, English)</a><a class="de" href="cv-jan-vratislav-de.pdf" download>Lebenslauf (PDF, Deutsch)</a></td></tr>
@@ -317,26 +323,24 @@ dialog.lb button{font:inherit;background:none;border:1px solid var(--rule);color
           <div class="when m"><b><span class="en">Current</span><span class="de">Aktuell</span></b><span><span class="en">Prague</span><span class="de">Prag</span> / Bern, CH</span></div>
           <div class="what">
             <h3>Symlab AG</h3>
-            <div class="role m"><span class="fl">FREELANCE</span> Senior .NET Developer · remote</div>
-            <p class="en">Lead developer of RF Studio, a web application for monitoring and configuring fleets of networked devices for a Swiss hardware manufacturer.</p>
-            <p class="de">Leitender Entwickler von RF Studio, einer Webanwendung zur Überwachung und Konfiguration vernetzter Geräteflotten für einen Schweizer Hardwarehersteller.</p>
+            <div class="role m"><span class="fl">FREELANCE</span> <span class="en">Forward Deployed Engineer (.NET &amp; AI)</span><span class="de">Forward Deployed Engineer (.NET &amp; KI)</span> · remote</div>
+            <p class="en">I own the entire software delivery for a Swiss hardware manufacturer end to end, working directly with the client and its hardware team: from gathering requirements through architecture and implementation to deployment and support.</p>
+            <p class="de">Ich verantworte die gesamte Softwarelieferung für einen Schweizer Hardwarehersteller von Anfang bis Ende und arbeite direkt mit dem Kunden und seinem Hardware-Team zusammen: von der Aufnahme der Anforderungen über Architektur und Implementierung bis zu Deployment und Support.</p>
             <ul class="en">
-              <li><strong>Project crisis management:</strong> took over a troubled project, stabilised it and brought it back on track</li>
-              <li><strong>Migration of a legacy C++/Qt desktop application</strong> to a modern Blazor Server web application on .NET 10, deployed on an embedded Linux device</li>
-              <li><strong>RF Studio in numbers:</strong> 170,000+ lines of C#/Razor in 14 projects, 3,100+ automated tests, 900+ commits since mid-2026</li>
-              <li><strong>Close collaboration with the hardware team</strong> on requirements, device protocols and overall design</li>
-              <li>Real-time dashboards, configuration management and device communication services</li>
-              <li><strong>Jammer Tester:</strong> automated production test station that drives signal generators, spectrum analysers and power supplies, runs test templates and produces PASS/FAIL reports. Developed since 2017: 50,000+ lines, 15 projects, 700+ automated tests</li>
-              <li>Earlier engagement (2023–2024): indoor device-location software, from a WPF proof of concept to a production app with a minimal API back end</li>
+              <li>Lead (and sole) developer of RF Studio, a web application for monitoring and configuring networked device fleets</li>
+              <li>Stabilised a troubled project and brought it back on track</li>
+              <li>Migrated a C++/Qt desktop application to Blazor Server on .NET 10 running on embedded Linux</li>
+              <li>AI-first workflow: AI agents (Claude Code) and MCP servers let me deliver the scope of a whole team on my own</li>
+              <li>Built Jammer Tester, an automated production test station</li>
+              <li>Earlier (2023 to 2024): built indoor device-location software from a WPF prototype to production</li>
             </ul>
             <ul class="de">
-              <li><strong>Krisenmanagement im Projekt:</strong> Übernahme eines kriselnden Projekts, Stabilisierung und Rückführung auf Kurs</li>
-              <li><strong>Migration einer bestehenden C++/Qt-Desktopanwendung</strong> auf eine moderne Blazor-Server-Webanwendung mit .NET 10, betrieben auf einem Embedded-Linux-Gerät</li>
-              <li><strong>RF Studio in Zahlen:</strong> über 170.000 Zeilen C#/Razor in 14 Projekten, über 3.100 automatisierte Tests, über 900 Commits seit Mitte 2026</li>
-              <li><strong>Enge Zusammenarbeit mit dem Hardware-Team</strong> bei Anforderungen, Geräteprotokollen und Gesamtdesign</li>
-              <li>Echtzeit-Dashboards, Konfigurationsmanagement und Services für die Gerätekommunikation</li>
-              <li><strong>Jammer Tester:</strong> automatisierter Produktionsprüfplatz, der Signalgeneratoren, Spektrumanalysatoren und Netzteile steuert, Testvorlagen ausführt und PASS/FAIL-Berichte erstellt. Entwickelt seit 2017: über 50.000 Zeilen, 15 Projekte, über 700 automatisierte Tests</li>
-              <li>Früheres Projekt (2023–2024): Software zur Ortung von Geräten in Gebäuden, vom WPF-Prototyp bis zur produktiven App mit Minimal-API-Backend</li>
+              <li>Leitender (und einziger) Entwickler von RF Studio, einer Webanwendung zur Überwachung und Konfiguration vernetzter Geräteflotten</li>
+              <li>Ein kriselndes Projekt stabilisiert und wieder auf Kurs gebracht</li>
+              <li>Migration einer C++/Qt-Desktopanwendung auf Blazor Server mit .NET 10, betrieben auf Embedded Linux</li>
+              <li>AI-first-Arbeitsweise: Dank KI-Agenten (Claude Code) und MCP-Servern liefere ich allein den Umfang eines ganzen Teams</li>
+              <li>Entwicklung von Jammer Tester, einem automatisierten Produktionsprüfplatz</li>
+              <li>Früher (2023 bis 2024): Software zur Ortung von Geräten in Gebäuden entwickelt, vom WPF-Prototyp bis in die Produktion</li>
             </ul>
             <div class="stack m">.NET 10, Blazor Server, ASP.NET Core, WPF, C++/Qt migration, instrument control</div>
             <div class="snaps m"><span class="lbl"><span class="en">SCREENSHOTS</span><span class="de">SCREENSHOTS</span> / </span><button type="button" data-full="img/rfstudio-operations.webp" data-group="symlab"><span class="t">RF Studio · Operations</span><span class="c" hidden><span class="en">RF Studio: operations overview with device groups, live status and alarms</span><span class="de">RF Studio: Betriebsübersicht mit Gerätegruppen, Live-Status und Alarmen</span></span></button> <button type="button" data-full="img/rfstudio-tuning.webp" data-group="symlab"><span class="t">RF Studio · Configuration</span><span class="c" hidden><span class="en">RF Studio: device configuration with live spectrum and waterfall</span><span class="de">RF Studio: Gerätekonfiguration mit Live-Spektrum und Wasserfall</span></span></button> <button type="button" data-full="img/jammer-tester.webp" data-group="symlab"><span class="t">Jammer Tester</span><span class="c" hidden><span class="en">Jammer Tester: test groups and instrument status</span><span class="de">Jammer Tester: Testgruppen und Gerätestatus</span></span></button> <button type="button" data-full="img/jammer-tester-report.webp" data-group="symlab"><span class="t">Test report</span><span class="c" hidden><span class="en">Jammer Tester: generated test report with limits and measurements</span><span class="de">Jammer Tester: generierter Prüfbericht mit Grenzwerten und Messwerten</span></span></button></div>
